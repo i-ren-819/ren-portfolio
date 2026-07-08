@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>cafe fuwari｜ふわり、ほっとする隠れ家カフェ</title>
+<meta name="description" content="ふわり、ほっとする、わたしの隠れ家カフェ。自家焙煎コーヒーと手づくりおやつの cafe fuwari。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="header__logo" href="#top">
+    <span class="header__logo-icon">☕</span>
+    <span class="header__logo-text">cafe fuwari<small>カフェ ふわり</small></span>
+  </a>
+  <nav class="header__nav">
+    <a href="#menu">メニュー</a>
+    <a href="#about">お店のこと</a>
+    <a href="#info">店舗情報</a>
+    <a href="#insta">Instagram</a>
+    <a class="header__cta" href="#info">アクセス</a>
+  </nav>
+  <button class="header__burger" aria-label="メニュー"><span></span><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero">
+    <div class="hero__photo"><img src="../../assets/img/cafe/hero.jpg" alt="朝の光とラテアート"></div>
+    <div class="hero__panel">
+      <p class="hero__tagline fade">ふわり、ほっとする、<br>わたしの隠れ家カフェ。</p>
+      <h1 class="hero__logo fade">cafe fuwari</h1>
+      <p class="hero__sub fade">— カフェ ふわり —</p>
+      <p class="hero__lead fade">自家焙煎のコーヒーと、手づくりの甘いもの。<br>路地の奥で、今日もことこと営業中です。</p>
+      <a class="btn fade" href="#menu">メニューを見る</a>
+      <span class="doodle doodle--star">✦</span>
+      <span class="doodle doodle--steam">〜〜</span>
+    </div>
+  </section>
+
+  <div class="wave wave--cream"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,32 C240,64 480,0 720,24 C960,48 1200,8 1440,32 L1440,60 L0,60 Z" fill="#faf3e7"/></svg></div>
+
+  <!-- ══════════ MENU ══════════ -->
+  <section class="menu" id="menu">
+    <div class="section-head fade">
+      <p class="section-head__en">MENU</p>
+      <h2>ふわりの定番メニュー</h2>
+      <p class="section-head__squiggle">〰〰〰</p>
+    </div>
+    <ul class="menu__grid">
+      <li class="menu-card fade"><figure><img src="../../assets/img/cafe/menu_latte.jpg" alt="ふわりラテ"></figure><h3>ふわりラテ</h3><p>自家焙煎豆のやさしいラテ。<br>ふわふわミルクが自慢です。</p><span class="menu-card__price">¥550</span></li>
+      <li class="menu-card fade" style="transition-delay:.1s"><figure><img src="../../assets/img/cafe/menu_pancake.jpg" alt="ふわふわパンケーキ"></figure><h3>ふわふわパンケーキ</h3><p>注文を受けてから焼き上げる、<br>しゅわしゅわ食感の一皿。</p><span class="menu-card__price">¥880</span></li>
+      <li class="menu-card fade" style="transition-delay:.2s"><figure><img src="../../assets/img/cafe/menu_toast.jpg" alt="たまごサンドトースト"></figure><h3>厚焼きたまごサンド</h3><p>ふわっと厚焼きたまごを、<br>もっちり食パンにはさんで。</p><span class="menu-card__price">¥680</span></li>
+      <li class="menu-card fade" style="transition-delay:.3s"><figure><img src="../../assets/img/cafe/menu_pudding.jpg" alt="むかしプリン"></figure><h3>むかしプリン</h3><p>かため生地にほろ苦カラメル。<br>どこかなつかしい味です。</p><span class="menu-card__price">¥480</span></li>
+    </ul>
+    <p class="menu__more fade"><a class="btn btn--outline" href="#">メニューをぜんぶ見る</a></p>
+  </section>
+
+  <div class="wave wave--white"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,28 C240,56 480,4 720,28 C960,52 1200,4 1440,28 L1440,60 L0,60 Z" fill="#ffffff"/></svg></div>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section class="about" id="about">
+    <div class="about__text fade">
+      <div class="section-head section-head--left">
+        <p class="section-head__en">ABOUT</p>
+        <h2>お店のこと</h2>
+      </div>
+      <p>cafe fuwari は、商店街の路地をすこし入ったところにある、カウンター6席＋テーブル2卓の小さなカフェです。</p>
+      <p>コーヒーは毎朝店内で焙煎。おやつは全部手づくり。ひとりでも、子ども連れでも、ふわりと肩の力が抜ける場所でありますように。</p>
+      <figure class="about__interior"><img src="../../assets/img/cafe/interior.jpg" alt="店内のようす"></figure>
+    </div>
+    <aside class="about__owner fade">
+      <figure><img src="../../assets/img/cafe/owner.jpg" alt="店主"></figure>
+      <div class="about__bubble">
+        <p class="about__bubble-label">店主のひとこと</p>
+        <p>「今日の豆はエチオピア。<br>すこし果実っぽい、夏向きの味です。<br>プリンは15時ごろ焼き上がります🍮」</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ══════════ SHOP INFO ══════════ -->
+  <section class="info" id="info">
+    <div class="section-head fade">
+      <p class="section-head__en">SHOP INFO</p>
+      <h2>店舗情報</h2>
+    </div>
+    <div class="info__body">
+      <table class="info__table fade">
+        <tr><th>店名</th><td>cafe fuwari（カフェ ふわり）</td></tr>
+        <tr><th>住所</th><td>大分県中津市◯◯商店街 7-8</td></tr>
+        <tr><th>営業時間</th><td>8:00 - 17:00（L.O. 16:30）</td></tr>
+        <tr><th>定休日</th><td>月曜・第3火曜</td></tr>
+        <tr><th>席数</th><td>カウンター6席・テーブル2卓</td></tr>
+        <tr><th>その他</th><td>テイクアウトOK／Wi-Fiあり／現金・PayPay</td></tr>
+      </table>
+      <div class="info__map fade">
+        <div class="info__map-inner">
+          <span class="info__pin">📍</span>
+          <p class="info__map-label">cafe fuwari</p>
+          <p class="info__map-note">アーケードの花屋さんの角を曲がって20歩</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ INSTAGRAM ══════════ -->
+  <section class="insta" id="insta">
+    <div class="section-head fade">
+      <p class="section-head__en">INSTAGRAM</p>
+      <h2>きょうのふわり</h2>
+      <p class="insta__handle">@cafe_fuwari</p>
+    </div>
+    <div class="insta__strip fade">
+      <img src="../../assets/img/cafe/menu_latte.jpg" alt="">
+      <img src="../../assets/img/cafe/menu_pudding.jpg" alt="">
+      <img src="../../assets/img/cafe/interior.jpg" alt="">
+      <img src="../../assets/img/cafe/menu_pancake.jpg" alt="">
+      <img src="../../assets/img/cafe/hero.jpg" alt="">
+      <img src="../../assets/img/cafe/menu_toast.jpg" alt="">
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wave wave--footer"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,36 C240,64 480,8 720,28 C960,48 1200,12 1440,36 L1440,60 L0,60 Z" fill="#b96b4b"/></svg></div>
+  <div class="footer__body">
+    <p class="footer__logo">cafe fuwari<small>カフェ ふわり</small></p>
+    <nav class="footer__nav">
+      <a href="#menu">メニュー</a>
+      <a href="#about">お店のこと</a>
+      <a href="#info">店舗情報</a>
+      <a href="#insta">Instagram</a>
+    </nav>
+    <p class="footer__copyright">© 2026 cafe fuwari</p>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('is-view'); io.unobserve(e.target); }
+}), { threshold: 0.15 });
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+document.querySelector('.header__burger').addEventListener('click', () =>
+  document.querySelector('.header__nav').classList.toggle('is-open'));
+</script>
+</body>
+</html>
